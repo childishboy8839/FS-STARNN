@@ -1,0 +1,2 @@
+time,best_epoch,best_val_loss,test_loss,test_acc,best_model,total_training_time_sec
+2026-05-27 01:45:14,44,0.464783,0.458256,0.812396,Experiment/PEMS08_AttnRes/epoch_44.params,40900.10
